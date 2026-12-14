@@ -13,7 +13,7 @@ GEM
       tempfile (~> 0.3.1)
       thor (~> 1.0)
     ast (2.4.3)
-    bigdecimal (4.1.3)
+    bigdecimal (4.1.4)
     byebug (13.0.0)
       reline (>= 0.6.0)
     coderay (1.1.3)
@@ -167,10 +167,10 @@ GEM
       unicode-emoji (~> 4.3)
     unicode-emoji (4.3.0)
     uri (1.1.3)
-    webmock (4.4.0)
+    webmock (5.1.0)
       addressable (>= 2.8.0)
       crack (>= 0.4.6)
-      diff-lcs (~> 1.3)
+      diff-lcs (>= 1.3, < 3)
       hashdiff (>= 0.4.0, < 2.0.0)
 
 PLATFORMS
@@ -208,7 +208,7 @@ CHECKSUMS
   amazing_print (3.0.0) sha256=2ceb5886e9b3593a7af357eb819b198fe65c982a30cda37914ccef30ba346bbe
   aruba (3.0.1) sha256=73bed71f8b5f7f8ace2a2ad3d8bbae3369fdcd1dd677978db9db02192913c2bd
   ast (2.4.3) sha256=954615157c1d6a382bc27d690d973195e79db7f55e9765ac7c481c60bdb4d383
-  bigdecimal (4.1.3) sha256=61ebe1e5e559bdc3cc6f2c0ee7f427321fc838f59611c294356eb04d6e21cf66
+  bigdecimal (4.1.4) sha256=786b23cdc1f7d300c68400d618781cf8c812a5eceb657e7792774569a8cae593
   byebug (13.0.0) sha256=d2263efe751941ca520fa29744b71972d39cbc41839496706f5d9b22e92ae05d
   coderay (1.1.3) sha256=dc530018a4684512f8f38143cd2a096c9f02a1fc2459edcfe534787a7fc77d4b
   contracts (0.17.3) sha256=e72e626413ea47099becb7b5683beb1c2ea902c69f5bad55c9258fe2b48314d7
@@ -291,7 +291,7 @@ CHECKSUMS
   unicode-display_width (3.3.0) sha256=4b7aa66a4b11db50f6f7e98411215cd0dd10eaecb665d36eec5bcacb3fa0b613
   unicode-emoji (4.3.0) sha256=11c02fa73290378c066bb0562cd4c87d8e1b706fbbe0059ca12746a4244de8ce
   uri (1.1.3) sha256=7b986f923a60080ee7ca286604c8649f22a9f29a96792e1d18e72fab40cef1bc
-  webmock (4.4.0) sha256=69d50c320368c5751ac1985a5f7aaa2466bada0b94fe8f5c3b034868782ae642
+  webmock (5.1.0) sha256=d4d7928fb967d85dee6180c26a7e671424ca8f26e2d37341555ae680ae5aac17
 
 BUNDLED WITH
   4.0.3
